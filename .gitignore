@@ -1,9 +1,8 @@
 # Python
 __pycache__/
 *.py[cod]
-*.log
 
-# Virtual environment
+# Virtual Environment
 venv/
 .venv/
 
@@ -12,10 +11,10 @@ db.sqlite3
 media/
 staticfiles/
 
-# Environment variables
+# Environment
 .env
 
-# React / Node
+# React
 node_modules/
 dist/
 build/
